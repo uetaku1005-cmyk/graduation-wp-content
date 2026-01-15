@@ -1,0 +1,12 @@
+# uploads（容量が大きい）
+wp-content/uploads
+
+# secrets
+wp-config.php
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode
